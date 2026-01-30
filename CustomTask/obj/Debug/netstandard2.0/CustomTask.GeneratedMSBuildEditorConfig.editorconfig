@@ -1,0 +1,5 @@
+is_global = true
+build_property.RootNamespace = CustomTask
+build_property.ProjectDir = C:\Repositories\MsBuild.Tasks\CustomTask\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

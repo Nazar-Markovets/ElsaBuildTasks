@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "WoWoIrRIYAw=",
+  "success": true,
+  "projectFilePath": "C:\\Repositories\\MsBuild.Tasks\\CustomTask\\CustomTask.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nazar\\.nuget\\packages\\microsoft.build.framework\\18.0.2\\microsoft.build.framework.18.0.2.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\microsoft.build.utilities.core\\18.0.2\\microsoft.build.utilities.core.18.0.2.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\mono.cecil\\0.11.6\\mono.cecil.0.11.6.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.collections.immutable\\6.0.1\\system.collections.immutable.6.0.1.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.memory\\4.5.4\\system.memory.4.5.4.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.numerics.vectors\\4.4.0\\system.numerics.vectors.4.4.0.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.reflection.metadata\\6.0.2\\system.reflection.metadata.6.0.2.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.reflection.metadataloadcontext\\6.0.1\\system.reflection.metadataloadcontext.6.0.1.nupkg.sha512",
+    "C:\\Users\\nazar\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

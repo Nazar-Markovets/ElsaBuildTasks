@@ -1,0 +1,63 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "CustomTask/1.0.0": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "18.0.2",
+          "Microsoft.Build.Utilities.Core": "18.0.2",
+          "System.Reflection.MetadataLoadContext": "6.0.1"
+        },
+        "runtime": {
+          "CustomTask.dll": {}
+        }
+      },
+      "Microsoft.Build.Framework/18.0.2": {},
+      "Microsoft.Build.Utilities.Core/18.0.2": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "18.0.2"
+        }
+      },
+      "System.Reflection.MetadataLoadContext/6.0.1": {
+        "runtime": {
+          "lib/net6.0/System.Reflection.MetadataLoadContext.dll": {
+            "assemblyVersion": "6.0.0.1",
+            "fileVersion": "6.0.3624.51421"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CustomTask/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Build.Framework/18.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sOSb+0J4G/jCBW/YqmRuL0eOMXgfw1KQLdC9TkbvfA5xs7uNm+PBQXJCOzSJGXtZcZrtXozcwxPmUiRUbmd7FA==",
+      "path": "microsoft.build.framework/18.0.2",
+      "hashPath": "microsoft.build.framework.18.0.2.nupkg.sha512"
+    },
+    "Microsoft.Build.Utilities.Core/18.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qsI2Mc8tbJEyg5m4oTvxlu5wY8te0TIVxObxILvrrPdeFUwH5V5UXUT2RV054b3S9msIR+7zViTWp4nRp0YGbQ==",
+      "path": "microsoft.build.utilities.core/18.0.2",
+      "hashPath": "microsoft.build.utilities.core.18.0.2.nupkg.sha512"
+    },
+    "System.Reflection.MetadataLoadContext/6.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9bztsPcl/IYldqZwLSVA8vFRhTJVIuG4wRfTRHebTcYlvQYN1VthB1357upHJx4fucAx9vNE+2e+zVJEcfeD/A==",
+      "path": "system.reflection.metadataloadcontext/6.0.1",
+      "hashPath": "system.reflection.metadataloadcontext.6.0.1.nupkg.sha512"
+    }
+  }
+}

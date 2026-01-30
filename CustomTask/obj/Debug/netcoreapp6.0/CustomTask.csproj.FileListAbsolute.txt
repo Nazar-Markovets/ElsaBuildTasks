@@ -1,0 +1,12 @@
+C:\Repositories\MsBuild.Tasks\CustomTask\bin\Debug\netcoreapp6.0\CustomTask.deps.json
+C:\Repositories\MsBuild.Tasks\CustomTask\bin\Debug\netcoreapp6.0\CustomTask.dll
+C:\Repositories\MsBuild.Tasks\CustomTask\bin\Debug\netcoreapp6.0\CustomTask.pdb
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.csproj.AssemblyReference.cache
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.AssemblyInfoInputs.cache
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.AssemblyInfo.cs
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.csproj.CoreCompileInputs.cache
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.dll
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\refint\CustomTask.dll
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\CustomTask.pdb
+C:\Repositories\MsBuild.Tasks\CustomTask\obj\Debug\netcoreapp6.0\ref\CustomTask.dll

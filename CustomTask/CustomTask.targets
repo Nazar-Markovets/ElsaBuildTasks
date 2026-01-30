@@ -1,0 +1,20 @@
+﻿<Project>
+
+    <PropertyGroup>
+        <CustomTasksAssembly>$(MSBuildThisFileDirectory)bin\$(Configuration)\netstandard2.0\CustomTask.dll</CustomTasksAssembly>
+<!--        <CustomTasksAssembly>$(MSBuildThisFileDirectory)bin\$(Configuration)\net6.0\CustomTask.dll</CustomTasksAssembly>-->
+<!--        <TempCustomTaskPath>$(IntermediateOutputPath)CustomTask.dll</TempCustomTaskPath>-->
+
+    </PropertyGroup>
+
+    <UsingTask TaskName="$(MSBuildThisFileName).ElsaValidateTask" AssemblyFile="$(CustomTasksAssembly)"/>
+    <!--    
+    Possible options
+    BeforeTargets="CoreCompile"
+    -->
+    <Target Name="RunCustomTask" AfterTargets="Build">
+        <Message Text="$(MSBuildThisFileName).ElsaValidateTask Starting..." Importance="High"/>
+        <ElsaValidateTask AssemblyPath="$(TargetPath)" Configuration="$(Configuration)" />
+    </Target>
+
+</Project>
