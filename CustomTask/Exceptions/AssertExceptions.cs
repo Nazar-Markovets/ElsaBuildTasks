@@ -13,6 +13,8 @@ namespace CustomTask.Exceptions
             _exceptions.Add(validation);
         }
         
+        public bool HasExceptions => _exceptions.Count > 0;
+        
         public IEnumerable<string> GetMessages() => _exceptions.Select(x => x.Message);
     }
 }

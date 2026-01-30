@@ -93,8 +93,13 @@ namespace CustomTask
                 return false;
             }
 
-            foreach (string message in exceptions.GetMessages())
-                Log.LogError(message);
+            if (exceptions.HasExceptions)
+            {
+                foreach (string message in exceptions.GetMessages())
+                    Log.LogError(message);
+                
+                return false;
+            }
             
             return true;
         }
