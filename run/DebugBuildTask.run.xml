@@ -1,5 +1,5 @@
 ﻿<component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="Unnamed" type="DotNetProject" factoryName=".NET Project" nameIsGenerated="true">
+  <configuration default="false" name="RunBuildTask[Win]" type="DotNetProject" factoryName=".NET Project" nameIsGenerated="true">
     <option name="EXE_PATH" value="$PROJECT_DIR$/../../Program Files/dotnet/sdk/8.0.406/MSBuild.dll" />
     <option name="PROGRAM_PARAMETERS" value="/t:Rebuild /p:CustomTasksEnabled=True /bl /p:TargetFramework=netcoreapp2.0" />
     <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/TestConsole/bin/Debug/net8.0" />

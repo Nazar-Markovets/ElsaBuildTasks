@@ -7,8 +7,7 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
-
-<!--    <Import Project="..\CustomTask\CustomTask.props"/>-->
+    <!--<Import Project="..\CustomTask\CustomTask.props"/>-->
     <ItemGroup>
       <ProjectReference Include="..\CustomTask\CustomTask.csproj" />
     </ItemGroup>
@@ -16,6 +15,4 @@
       <PackageReference Include="Elsa.Core" Version="2.13.0" />
     </ItemGroup>
     <Import Project="..\CustomTask\CustomTask.targets"/>
-
-
 </Project>

@@ -98,60 +98,6 @@ namespace CustomTask
             
             return true;
         }
-        
-        /*
-         * public override bool Execute()
-        {
-            AssertExceptions exceptions = new AssertExceptions();
-            try
-            {
-                Assembly runtimeAssembly = Assembly.LoadFrom(AssemblyPath);
-                if (runtimeAssembly.Location.Contains(runtimeAssembly.ManifestModule.Name))
-                {
-                    string folder = runtimeAssembly.Location.Replace(runtimeAssembly.ManifestModule.Name, string.Empty);
-                    
-                    // AppDomain.CurrentDomain.AssemblyResolve += (sender, args) =>
-                    // {
-                    //     if (string.IsNullOrEmpty(folder))
-                    //         return null;
-                    //
-                    //     var assemblyName = new AssemblyName(args.Name).Name;
-                    //     var path = Path.Combine(folder, assemblyName + ".dll");
-                    //     if (File.Exists(path))
-                    //         return Assembly.LoadFrom(path);
-                    //     return null;
-                    // };
-                    
-                    
-                    string elsaLocation = runtimeAssembly.Location.Replace(runtimeAssembly.ManifestModule.Name, "Elsa.Core.dll");
-                    if (File.Exists(elsaLocation))
-                    {
-                        Log.LogMessage(MessageImportance.High, elsaLocation);
-                        Assembly elsaAssembly = Assembly.LoadFrom(elsaLocation);
-                        
-                        Log.LogMessage(MessageImportance.High, elsaAssembly.FullName);
-                        
-                        var version = elsaAssembly.GetName().Version?.ToString();
-                        Log.LogMessage(MessageImportance.High, $"Found Elsa Version: {version}");
-
-                        ElsaPostSuspendAssertations elsa = new ElsaPostSuspendAssertations(elsaAssembly);
-                        exceptions.Append(elsa.AssertPostSuspendTask());
-                    }
-                }
-
-            }
-            catch(Exception e)
-            {
-                Log.LogError($"Failed to build the project. Not expected exceptions. {e.Message}, {e.StackTrace}");
-                return false;
-            }
-
-            foreach (string message in exceptions.GetMessages())
-                Log.LogError(message);
-            
-            return true;
-        }
-         */
     }
 }
 
